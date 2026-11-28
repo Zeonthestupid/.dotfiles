@@ -9,12 +9,11 @@ This IS NOT production ready, and is very new!! YAY
 
 <details>
 <summary>"Tech Stack"</summary>
-| Window manager          | MangoWM                  |
-|-------------------------|--------------------------|
-| Terminal stuff          | Alacritty, Zsh, Starship |
-| App launcher (for now)  | Vicinae                  |
-| Shell                   | Quickshell (r2: see qs)  |
-| Other                   | Thunar (file manager)    |
+Window manager : MangoWM
+Terminal stuff: Alacritty, Zsh, Starship
+App launcher (for now): Vicinae
+Shell: Quickshell (r2: see quickshell directory)
+Other: Thunar (file manager)    |
 </details>
 
 <details>
