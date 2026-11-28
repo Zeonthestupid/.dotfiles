@@ -1,0 +1,47 @@
+/* Generated from colors.json */
+
+* {
+    font-family: "CommitMono Nerd Font";
+}
+
+window,
+.background {
+    background-color: #1e1e2e;
+    color: #cdd6f4;
+}
+
+menu,
+.menu,
+popover,
+.background.popup {
+    background-color: #1e1e2e;
+    color: #cdd6f4;
+    border: 1px solid #45475a;
+    border-radius: 10px;
+}
+
+menuitem,
+modelbutton {
+    color: #cdd6f4;
+    padding: 6px 10px;
+    border-radius: 6px;
+}
+
+menuitem:hover,
+modelbutton:hover {
+    background-color: #313244;
+    color: #cdd6f4;
+}
+
+menuitem:disabled {
+    color: #6c7086;
+}
+
+separator {
+    background-color: #45475a;
+}
+
+check,
+radio {
+    color: #89b4fa;
+}
